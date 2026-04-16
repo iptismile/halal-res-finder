@@ -1,0 +1,172 @@
+.page { position: relative; }
+
+.hero {
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 60%, var(--primary-light) 100%);
+  padding: 32px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.heroContent { flex: 1; }
+.heroArabic { font-size: 18px; color: var(--gold); margin-bottom: 8px; }
+.heroTitle { font-size: 28px; font-weight: 800; color: white; line-height: 1.2; margin-bottom: 6px; }
+.heroSub { font-size: 14px; color: rgba(255,255,255,0.8); margin-bottom: 16px; }
+
+.heroStats {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255,255,255,0.12);
+  border-radius: 10px;
+  padding: 10px 16px;
+  width: fit-content;
+}
+.stat { font-size: 13px; color: white; }
+.stat strong { font-size: 16px; font-weight: 800; color: var(--gold); display: block; }
+.statDivider { width: 1px; height: 28px; background: rgba(255,255,255,0.2); }
+
+.heroEmoji { font-size: 72px; opacity: 0.9; flex-shrink: 0; }
+
+.content { max-width: 1200px; margin: 0 auto; padding: 20px 20px 40px; }
+
+.cityRow {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  margin-bottom: 12px;
+  scrollbar-width: none;
+}
+.cityRow::-webkit-scrollbar { display: none; }
+
+.cityChip {
+  display: flex; align-items: center; gap: 6px;
+  padding: 8px 16px;
+  border-radius: 22px;
+  border: 1.5px solid var(--border);
+  background: white;
+  font-size: 13px; font-weight: 600;
+  color: var(--text-primary);
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+.cityChip:hover { border-color: var(--primary); color: var(--primary); }
+.cityActive {
+  background: var(--primary) !important;
+  border-color: var(--primary) !important;
+  color: white !important;
+  box-shadow: 0 2px 8px rgba(27,107,58,0.3);
+}
+
+.catRow {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  margin-bottom: 16px;
+  scrollbar-width: none;
+}
+.catRow::-webkit-scrollbar { display: none; }
+
+.catChip {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1.5px solid var(--border);
+  background: white;
+  font-size: 13px; font-weight: 600;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+.catChip:hover { border-color: var(--primary); color: var(--primary); }
+.catActive {
+  background: rgba(27,107,58,0.1) !important;
+  border-color: var(--primary) !important;
+  color: var(--primary) !important;
+}
+
+.actionRow {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.filterBtn {
+  display: flex; align-items: center; gap: 6px;
+  padding: 9px 18px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  background: white;
+  font-size: 14px; font-weight: 600;
+  color: var(--text-primary);
+  transition: all 0.2s;
+}
+.filterBtn:hover { border-color: var(--primary); color: var(--primary); }
+
+.submitBtn {
+  display: flex; align-items: center; gap: 6px;
+  padding: 9px 18px;
+  border-radius: 10px;
+  background: var(--gold);
+  border: none;
+  font-size: 14px; font-weight: 700;
+  color: white;
+  transition: background 0.2s;
+}
+.submitBtn:hover { background: var(--gold-light); }
+
+.section { margin-bottom: 32px; }
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.sectionTitle {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 18px; font-weight: 800; color: var(--text-primary);
+}
+.count { font-size: 13px; color: var(--text-hint); }
+
+.hScroll {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: none;
+}
+.hScroll::-webkit-scrollbar { display: none; }
+
+.listStack { display: flex; flex-direction: column; gap: 10px; }
+
+.empty {
+  text-align: center;
+  padding: 60px 20px;
+}
+.emptyIcon { font-size: 56px; margin-bottom: 16px; }
+.emptyTitle { font-size: 18px; font-weight: 700; color: var(--text-secondary); margin-bottom: 6px; }
+.emptySub { font-size: 14px; color: var(--text-hint); }
+
+.fab {
+  position: fixed;
+  bottom: 88px;
+  right: 20px;
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 16px rgba(27,107,58,0.4);
+  display: flex; align-items: center; justify-content: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  z-index: 50;
+}
+.fab:hover { transform: scale(1.08); box-shadow: 0 6px 20px rgba(27,107,58,0.5); }
+
+@media (max-width: 640px) {
+  .heroTitle { font-size: 22px; }
+  .heroEmoji { font-size: 48px; }
+}

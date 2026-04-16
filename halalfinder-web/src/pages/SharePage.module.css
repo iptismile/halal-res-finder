@@ -1,0 +1,192 @@
+.page { padding-bottom: 40px; }
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary), var(--primary-light));
+  padding: 36px 24px 32px;
+  text-align: center;
+}
+.heroIcon { font-size: 52px; margin-bottom: 12px; }
+.heroTitle {
+  font-size: 26px; font-weight: 800; color: white; margin-bottom: 8px;
+}
+.heroSub {
+  font-size: 14px; color: rgba(255,255,255,0.82); line-height: 1.6; max-width: 320px; margin: 0 auto;
+}
+
+/* Content */
+.content {
+  max-width: 600px; margin: 0 auto;
+  padding: 20px 16px;
+  display: flex; flex-direction: column; gap: 16px;
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  display: flex; flex-direction: column; gap: 12px;
+}
+.cardTitle {
+  display: flex; align-items: center; gap: 7px;
+  font-size: 15px; font-weight: 800; color: var(--text-primary);
+}
+.cardSub { font-size: 13px; color: var(--text-hint); margin-top: -4px; }
+
+/* Link row */
+.linkRow {
+  display: flex; align-items: center; gap: 10px;
+  background: var(--bg); border-radius: 10px; padding: 10px 14px;
+}
+.linkText {
+  flex: 1; font-size: 13px; color: var(--primary);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  font-weight: 600;
+}
+
+/* Copy button */
+.copyBtn {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 7px 14px; border-radius: 8px;
+  border: 1.5px solid var(--primary);
+  background: white; color: var(--primary);
+  font-size: 13px; font-weight: 700;
+  font-family: 'Cairo', sans-serif;
+  white-space: nowrap;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+.copyBtn:hover { background: var(--primary); color: white; }
+.copyBtn.copied { background: var(--halal-green); border-color: var(--halal-green); color: white; }
+.copyBtn.fullWidth { width: 100%; justify-content: center; padding: 12px; font-size: 14px; }
+
+/* Native share */
+.nativeShareBtn {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  width: 100%; padding: 14px;
+  background: var(--primary); color: white;
+  border: none; border-radius: 14px;
+  font-size: 16px; font-weight: 700;
+  font-family: 'Cairo', sans-serif;
+  box-shadow: 0 4px 16px rgba(27,107,58,0.35);
+  transition: background 0.2s, transform 0.15s;
+}
+.nativeShareBtn:hover { background: var(--primary-light); transform: translateY(-1px); }
+.nativeShareBtn:active { transform: translateY(0); }
+
+/* Social grid */
+.socialGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.socialBtn {
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  padding: 14px 8px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent) 10%, white);
+  border: 1.5px solid color-mix(in srgb, var(--accent) 25%, transparent);
+  text-decoration: none;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.socialBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+.socialIcon { font-size: 26px; }
+.socialLabel {
+  font-size: 11px; font-weight: 700;
+  color: var(--text-primary);
+  text-align: center;
+}
+
+/* QR */
+.qrWrap {
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  padding: 16px;
+  background: var(--bg); border-radius: 12px;
+}
+.qrImg {
+  width: 180px; height: 180px;
+  border-radius: 10px;
+  border: 3px solid var(--primary);
+  padding: 4px; background: white;
+}
+.qrLabel { font-size: 12px; color: var(--text-hint); font-weight: 600; }
+
+.downloadQrBtn {
+  width: 100%; padding: 11px;
+  border: 1.5px solid var(--primary);
+  border-radius: 10px; background: white;
+  color: var(--primary); font-size: 14px; font-weight: 700;
+  font-family: 'Cairo', sans-serif;
+  transition: all 0.2s;
+}
+.downloadQrBtn:hover { background: var(--primary); color: white; }
+
+/* Restaurant share list */
+.resList { display: flex; flex-direction: column; gap: 10px; }
+.resRow {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; padding: 12px 14px;
+  background: var(--bg); border-radius: 10px;
+  flex-wrap: wrap;
+}
+.resInfo { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.resName {
+  font-size: 14px; font-weight: 700; color: var(--text-primary);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.resCity {
+  font-size: 11px; color: var(--text-hint); text-transform: capitalize;
+}
+.resBtns { display: flex; gap: 6px; flex-shrink: 0; }
+
+.resShareBtn {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 6px 10px; border-radius: 7px;
+  border: 1.5px solid var(--border);
+  background: white; color: var(--text-secondary);
+  font-size: 12px; font-weight: 700;
+  font-family: 'Cairo', sans-serif;
+  transition: all 0.2s;
+}
+.resShareBtn:hover { border-color: var(--primary); color: var(--primary); }
+.resShareBtn.copied { background: var(--halal-green); border-color: var(--halal-green); color: white; }
+
+.waBtn {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 6px 10px; border-radius: 7px;
+  background: #25D366; color: white;
+  font-size: 12px; font-weight: 700;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+.waBtn:hover { opacity: 0.85; }
+
+/* Invite message */
+.messageBox {
+  background: var(--bg); border-radius: 10px;
+  padding: 14px; border-left: 3px solid var(--primary);
+}
+.messageText {
+  font-size: 13px; color: var(--text-secondary);
+  line-height: 1.8; white-space: pre-line;
+}
+
+/* Empty favorites */
+.emptyFav { text-align: center; padding: 8px 0; }
+.emptyFav p { font-size: 13px; color: var(--text-hint); margin-bottom: 12px; }
+.exploreBtn {
+  background: var(--primary); color: white;
+  border: none; border-radius: 8px;
+  padding: 9px 20px; font-size: 13px; font-weight: 700;
+  font-family: 'Cairo', sans-serif;
+}
+
+/* Footer */
+.footer { text-align: center; padding: 16px 0 8px; }
+.footerArabic { font-size: 20px; color: var(--gold); margin-bottom: 6px; }
+.footerText { font-size: 13px; color: var(--text-hint); }

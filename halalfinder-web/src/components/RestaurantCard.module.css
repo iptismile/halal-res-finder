@@ -1,0 +1,120 @@
+/* Card variant */
+.card {
+  background: white;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  width: 220px;
+  flex-shrink: 0;
+}
+.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+
+.cardImg {
+  position: relative;
+  height: 140px;
+  overflow: hidden;
+}
+.cardImg img { width: 100%; height: 100%; object-fit: cover; }
+.imgPlaceholder {
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 40px;
+}
+.cardImgOverlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.5) 0%, transparent 60%);
+}
+.cardBottom {
+  position: absolute; bottom: 8px; left: 8px; right: 8px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.cardBody { padding: 12px; display: flex; flex-direction: column; gap: 6px; }
+.cardName { font-size: 15px; font-weight: 700; color: var(--text-primary); line-height: 1.3; }
+.cardMeta { display: flex; align-items: center; gap: 8px; }
+.cardAddress {
+  display: flex; align-items: center; gap: 4px;
+  font-size: 11px; color: var(--text-hint);
+}
+
+/* List variant */
+.listItem {
+  display: flex;
+  gap: 12px;
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 12px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  position: relative;
+}
+.listItem:hover { transform: translateY(-1px); box-shadow: var(--shadow-lg); }
+
+.listThumb {
+  width: 80px; height: 80px;
+  border-radius: 10px; overflow: hidden; flex-shrink: 0; position: relative;
+}
+.listThumb img { width: 100%; height: 100%; object-fit: cover; }
+.thumbPlaceholder {
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px;
+}
+
+.listInfo { flex: 1; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.listTop { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.listName { font-size: 15px; font-weight: 700; color: var(--text-primary); flex: 1; }
+.listMeta { display: flex; align-items: center; gap: 8px; }
+.listBottom { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.address {
+  display: flex; align-items: center; gap: 3px;
+  font-size: 11px; color: var(--text-hint);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+
+/* Shared */
+.category { font-size: 12px; color: var(--text-secondary); }
+.price { font-size: 12px; font-weight: 700; color: var(--text-secondary); }
+
+.openBadge {
+  font-size: 11px; font-weight: 700; border-radius: 6px;
+  padding: 2px 7px; white-space: nowrap;
+}
+.open { background: var(--halal-bg); color: var(--halal-green); }
+.closed { background: #FEE2E2; color: var(--error); }
+
+.sponsoredBadge {
+  position: absolute; top: 8px; left: 8px;
+  background: var(--gold); color: white;
+  font-size: 10px; font-weight: 700;
+  padding: 2px 7px; border-radius: 6px;
+}
+
+.favBtn {
+  background: rgba(255,255,255,0.9);
+  border: none; border-radius: 50%;
+  width: 30px; height: 30px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text-hint);
+  transition: color 0.2s, background 0.2s;
+  flex-shrink: 0;
+}
+.favBtn:hover { color: #EF4444; }
+.favActive { color: #EF4444 !important; background: #FEE2E2 !important; }
+
+/* Card variant fav position */
+.card .favBtn {
+  position: absolute; top: 8px; right: 8px;
+}
+
+.feature {
+  font-size: 11px; color: var(--primary);
+  background: rgba(27,107,58,0.08);
+  padding: 2px 8px; border-radius: 6px;
+  display: inline-flex; align-items: center; gap: 3px;
+  width: fit-content;
+}
